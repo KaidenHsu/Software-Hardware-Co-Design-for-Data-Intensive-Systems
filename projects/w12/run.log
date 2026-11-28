@@ -1,0 +1,74 @@
+$ /home/kaiden_di/Hw_Sw_CoDesign/w12_lab/.venv/bin/python -c import\ sys\;\ sys.exit\(0\ if\ sys.version_info\[:2\]\ ==\ \(3\,\ 11\)\ else\ \"The\ lab\ requires\ Python\ 3.11\ in\ .venv.\"\)
+
+
+
+
+$ /home/kaiden_di/Hw_Sw_CoDesign/w12_lab/.venv/bin/python -c import\ optuna\;\ print\(\"Optuna:\"\,\ optuna.__version__\)
+
+Optuna: 4.6.0
+
+
+
+$ /home/kaiden_di/Hw_Sw_CoDesign/w12_lab/.venv/bin/python /home/kaiden_di/Hw_Sw_CoDesign/w12_lab/scripts/run_DSE.py inspect --data /home/kaiden_di/Hw_Sw_CoDesign/w12_lab/W12_DSE_input_dataset.csv
+
+Python: 3.11.13 CSV SHA256: f55755e322e321802f1a754409318ec0c82bc0f0b981a7635f9a87d8e4399d73
+measured clustered designs: 8
+measured scattered designs: 8
+model clustered designs: 24
+model scattered designs: 24
+First row: {'space': 'measured', 'pattern': 'clustered', 'tile': 256, 'policy': 'full', 'rows': 1024, 'cols': 4096, 'macs': 8192, 'x_loads': 2048, 'command_count': 10242, 'command_bytes': 81936, 'local_array_bytes': 4608, 'optimistic_core_cycles': 21506, 'rtl_cycles': 21849, 'dram_cycles': 22303, 'dram_requests': 5377, 'dram_completed': 5377, 'dram_outstanding': 0, 'oracle_sha256': '6f05ff178e59aeb0ca3fc990ed361970d1297822a0de585dbebbd0f511bfb31c', 'correctness': 'PASS', 'evidence': 'RTL_AND_STANDALONE_DDR3'}
+
+
+
+$ /home/kaiden_di/Hw_Sw_CoDesign/w12_lab/.venv/bin/python /home/kaiden_di/Hw_Sw_CoDesign/w12_lab/scripts/run_DSE.py audit --data /home/kaiden_di/Hw_Sw_CoDesign/w12_lab/W12_DSE_input_dataset.csv
+
+Python: 3.11.13 CSV SHA256: f55755e322e321802f1a754409318ec0c82bc0f0b981a7635f9a87d8e4399d73
+DATA_AUDIT=PASS (archived evidence checks, not fresh simulation)
+
+
+
+$ /home/kaiden_di/Hw_Sw_CoDesign/w12_lab/.venv/bin/python /home/kaiden_di/Hw_Sw_CoDesign/w12_lab/scripts/run_DSE.py selftest --data /home/kaiden_di/Hw_Sw_CoDesign/w12_lab/W12_DSE_input_dataset.csv
+
+Python: 3.11.13 CSV SHA256: f55755e322e321802f1a754409318ec0c82bc0f0b981a7635f9a87d8e4399d73
+DATA_AUDIT=PASS (archived evidence checks, not fresh simulation)
+PUBLIC_SELFTEST=PASS
+
+
+
+$ /home/kaiden_di/Hw_Sw_CoDesign/w12_lab/.venv/bin/python /home/kaiden_di/Hw_Sw_CoDesign/w12_lab/scripts/run_DSE.py analyze --data /home/kaiden_di/Hw_Sw_CoDesign/w12_lab/W12_DSE_input_dataset.csv
+
+Python: 3.11.13 CSV SHA256: f55755e322e321802f1a754409318ec0c82bc0f0b981a7635f9a87d8e4399d73
+DATA_AUDIT=PASS (archived evidence checks, not fresh simulation)
+
+ clustered frontier: [(256, 'selective')]
+tile  cycles_saved  reduction_pct  X_loads_saved  bytes_saved  DDR3_cycles_saved
+256 32 0.146 33 264 71
+512 32 0.146 33 264 71
+1024 32 0.146 33 264 71
+2048 32 0.146 33 264 71
+
+ scattered frontier: [(256, 'selective')]
+tile  cycles_saved  reduction_pct  X_loads_saved  bytes_saved  DDR3_cycles_saved
+256 539 2.256 540 4320 1066
+512 539 2.256 540 4320 1066
+1024 539 2.256 540 4320 1066
+2048 539 2.256 540 4320 1066
+
+
+
+$ /home/kaiden_di/Hw_Sw_CoDesign/w12_lab/.venv/bin/python /home/kaiden_di/Hw_Sw_CoDesign/w12_lab/scripts/run_DSE.py search --data /home/kaiden_di/Hw_Sw_CoDesign/w12_lab/W12_DSE_input_dataset.csv --out /home/kaiden_di/Hw_Sw_CoDesign/w12_lab/.dse-run.wIowiD/results
+
+Python: 3.11.13 CSV SHA256: f55755e322e321802f1a754409318ec0c82bc0f0b981a7635f9a87d8e4399d73
+DATA_AUDIT=PASS (archived evidence checks, not fresh simulation)
+measured clustered grid coverage % 100.0 mean duplicates 0 pair recovery runs 1 / 1 mean config recall 1.0
+measured clustered random coverage % 42.5 mean duplicates 0.6 pair recovery runs 0 / 5 mean config recall 0.0
+measured scattered grid coverage % 100.0 mean duplicates 0 pair recovery runs 1 / 1 mean config recall 1.0
+measured scattered random coverage % 42.5 mean duplicates 0.6 pair recovery runs 0 / 5 mean config recall 0.0
+model clustered grid coverage % 100.0 mean duplicates 0 pair recovery runs 1 / 1 mean config recall 1.0
+model clustered random coverage % 40.0 mean duplicates 2.4 pair recovery runs 3 / 5 mean config recall 0.3
+model clustered nsga2 coverage % 34.17 mean duplicates 3.8 pair recovery runs 3 / 5 mean config recall 0.3
+model scattered grid coverage % 100.0 mean duplicates 0 pair recovery runs 1 / 1 mean config recall 1.0
+model scattered random coverage % 40.0 mean duplicates 2.4 pair recovery runs 3 / 5 mean config recall 0.3
+model scattered nsga2 coverage % 34.17 mean duplicates 3.8 pair recovery runs 3 / 5 mean config recall 0.3
+SEARCH_COMPLETE /home/kaiden_di/Hw_Sw_CoDesign/w12_lab/.dse-run.wIowiD/results
+Search results: /home/kaiden_di/Hw_Sw_CoDesign/w12_lab/DSE

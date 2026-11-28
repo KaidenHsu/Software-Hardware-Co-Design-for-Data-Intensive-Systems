@@ -14,6 +14,7 @@ Projects | Description
 [W9][w9]| CSR SpMV: AXI4-Stream Accelerator DDR3 Trace Replay and Row-Buffer Analysis with Ramulator
 [W11-1][w11_1]| Dual-Issue Accelerator MAC Scheduling with Row Hazards and Bank Conflicts
 [W11-2][w11_2]| CSR SpMV: Worker Load Balancing across Partitioning Schemes
+[W12][w12]| Design Space Exploration for an SpMV Accelerator with Optuna
 
 [w6_1]: projects/w6_1/
 [w6_2]: projects/w6_2/
@@ -23,5 +24,6 @@ Projects | Description
 [w9]: projects/w9/
 [w11_1]: projects/w11_1/
 [w11_2]: projects/w11_2/
+[w12]: projects/w12/
 
 <p align="center"><img src="images/banner.png" alt="banner" /></p>

@@ -1,0 +1,15 @@
+{
+  "python": "3.11.13 (main, Jun  1 2026, 00:00:00) [GCC 11.5.0 20240719 (Red Hat 11.5.0-14)]",
+  "optuna": "4.6.0",
+  "dataset_sha256": "f55755e322e321802f1a754409318ec0c82bc0f0b981a7635f9a87d8e4399d73",
+  "script_sha256": "b6a5331b7ff310127b7d346707efaa76ba09d1c045bdc5a5e6f6501c07effb79",
+  "evidence": "cached RTL or analytical bound, no simulator calls",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "n_jobs": 1
+}
