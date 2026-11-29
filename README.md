@@ -12,8 +12,8 @@ Projects | Description
 [W6-4][w6_4]| CSR SpMM: Profiling Access Locality Impact with Hotspot Analysis and Working Set Sweep
 [W8][w8]| CSR SpMV: DDR4 vs HBM2 Off-chip Memory Access Comparison with Gem5 and Ramulator
 [W9][w9]| CSR SpMV: AXI4-Stream Accelerator DDR3 Trace Replay and Row-Buffer Analysis with Ramulator
-[W11-1][w11_1]| Dual-Issue Accelerator MAC Scheduling with Row Hazards and Bank Conflicts
-[W11-2][w11_2]| CSR SpMV: Worker Load Balancing across Partitioning Schemes
+[W11-1][w11_1]| CSR SpMV: Dual-Issue Accelerator MAC Scheduling with Row Hazards and Bank Conflicts
+[W11-2][w11_2]| CSR SpMV: Load Balancing Algorithms for Performance Consistency
 [W12][w12]| Design Space Exploration for an SpMV Accelerator with Optuna
 
 [w6_1]: projects/w6_1/
