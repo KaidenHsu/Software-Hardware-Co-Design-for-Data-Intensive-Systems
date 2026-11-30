@@ -28,7 +28,7 @@ Projects | Workload | Description
 [w9]: projects/w9/
 [w11_1]: projects/w11_1/
 
-## Design Space Exploration (DSE) and Design of Experimets (DoE)
+## Design Space Exploration (DSE) and Design of Experiments (DoE)
 
 Projects | Workload | Description
 --- | --- | ---
