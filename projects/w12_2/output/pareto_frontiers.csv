@@ -1,0 +1,3 @@
+workload,tile_entries,load_policy,rows,columns,mac_commands,x_load_commands,rtl_sim_cycles,oracle_status,command_count,command_bytes,dma_proxy_bytes,logical_storage_bytes,modeled_min_cycles,rtl_excess_cycles
+clustered,256,selective,1024,4096,8192,2015,21817,PASS,10209,81672,85768,4608,21473,344
+scattered,256,selective,1024,4096,8192,3556,23357,PASS,11750,94000,98096,4608,23014,343

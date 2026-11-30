@@ -1,0 +1,81 @@
+{
+  "storage_budget_bytes": 6144,
+  "ranking": [
+    "worst_case_rtl_sim_cycles",
+    "logical_storage_bytes",
+    "tile_entries",
+    "load_policy"
+  ],
+  "selected_design": {
+    "tile_entries": 256,
+    "load_policy": "selective",
+    "logical_storage_bytes": 4608,
+    "rtl_sim_cycles_by_workload": {
+      "clustered": 21817,
+      "scattered": 23357
+    },
+    "worst_case_rtl_sim_cycles": 23357
+  },
+  "feasible_designs": [
+    {
+      "tile_entries": 256,
+      "load_policy": "selective",
+      "logical_storage_bytes": 4608,
+      "rtl_sim_cycles_by_workload": {
+        "clustered": 21817,
+        "scattered": 23357
+      },
+      "worst_case_rtl_sim_cycles": 23357
+    },
+    {
+      "tile_entries": 512,
+      "load_policy": "selective",
+      "logical_storage_bytes": 5120,
+      "rtl_sim_cycles_by_workload": {
+        "clustered": 21817,
+        "scattered": 23357
+      },
+      "worst_case_rtl_sim_cycles": 23357
+    },
+    {
+      "tile_entries": 1024,
+      "load_policy": "selective",
+      "logical_storage_bytes": 6144,
+      "rtl_sim_cycles_by_workload": {
+        "clustered": 21817,
+        "scattered": 23357
+      },
+      "worst_case_rtl_sim_cycles": 23357
+    },
+    {
+      "tile_entries": 256,
+      "load_policy": "full",
+      "logical_storage_bytes": 4608,
+      "rtl_sim_cycles_by_workload": {
+        "clustered": 21849,
+        "scattered": 23896
+      },
+      "worst_case_rtl_sim_cycles": 23896
+    },
+    {
+      "tile_entries": 512,
+      "load_policy": "full",
+      "logical_storage_bytes": 5120,
+      "rtl_sim_cycles_by_workload": {
+        "clustered": 21849,
+        "scattered": 23896
+      },
+      "worst_case_rtl_sim_cycles": 23896
+    },
+    {
+      "tile_entries": 1024,
+      "load_policy": "full",
+      "logical_storage_bytes": 6144,
+      "rtl_sim_cycles_by_workload": {
+        "clustered": 21849,
+        "scattered": 23896
+      },
+      "worst_case_rtl_sim_cycles": 23896
+    }
+  ]
+}

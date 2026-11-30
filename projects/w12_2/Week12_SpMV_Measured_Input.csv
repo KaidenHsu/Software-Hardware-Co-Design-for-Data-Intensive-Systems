@@ -1,0 +1,17 @@
+workload,tile_entries,load_policy,rows,columns,mac_commands,x_load_commands,rtl_sim_cycles,oracle_status
+clustered,256,full,1024,4096,8192,2048,21849,PASS
+clustered,256,selective,1024,4096,8192,2015,21817,PASS
+clustered,512,full,1024,4096,8192,2048,21849,PASS
+clustered,512,selective,1024,4096,8192,2015,21817,PASS
+clustered,1024,full,1024,4096,8192,2048,21849,PASS
+clustered,1024,selective,1024,4096,8192,2015,21817,PASS
+clustered,2048,full,1024,4096,8192,2048,21849,PASS
+clustered,2048,selective,1024,4096,8192,2015,21817,PASS
+scattered,256,full,1024,4096,8192,4096,23896,PASS
+scattered,256,selective,1024,4096,8192,3556,23357,PASS
+scattered,512,full,1024,4096,8192,4096,23896,PASS
+scattered,512,selective,1024,4096,8192,3556,23357,PASS
+scattered,1024,full,1024,4096,8192,4096,23896,PASS
+scattered,1024,selective,1024,4096,8192,3556,23357,PASS
+scattered,2048,full,1024,4096,8192,4096,23896,PASS
+scattered,2048,selective,1024,4096,8192,3556,23357,PASS

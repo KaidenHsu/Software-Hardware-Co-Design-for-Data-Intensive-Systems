@@ -1,4 +1,4 @@
-# W12. Accelerator DSE with Optuna: Comparing Search Strategies
+# W12-1. Design Space Exploration with Optuna: Comparing Search Strategies
 
 ## 1. Introduction
 

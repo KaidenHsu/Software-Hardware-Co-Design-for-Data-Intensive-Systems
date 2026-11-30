@@ -1,6 +1,6 @@
 # Software-Hardware Co-Design for Data-Intensive Systems
 
-Throughout the semester, the homework and labs use sparse matrix–vector multiplication (SpMV) and sparse matrix–matrix multiplication (SpMM) to study software–hardware co-design. Both workloads store the sparse input matrix in compressed sparse row (CSR) format, a common sparse matrix representation supported by many numerical computing libraries.
+Sparse matrix–vector multiplication (SpMV) and sparse matrix–matrix multiplication (SpMM) are used as the workload throughout the semester to study software–hardware co-design and design trade-offs. Both workloads store the sparse input matrix in compressed sparse row (CSR) format, a common sparse matrix representation supported by many numerical computing libraries.
 
 ## Workload Characterization and Memory Access Patterns
 
@@ -33,9 +33,11 @@ Projects | Workload | Description
 Projects | Workload | Description
 --- | --- | ---
 [Week 11-2][w11_2] | SpMV | Load Balancing Algorithms for Consistent Performance
-[Week 12][w12] | SpMV | Accelerator DSE with Optuna: Comparing Search Strategies
+[Week 12-1][w12_1] | SpMV | Design Space Exploration with Optuna: Comparing Search Strategies
+[Week 12-2][w12_2] | SpMV | Design Space Exploration by Exhaustive Enumeration
 
 [w11_2]: projects/w11_2/
-[w12]: projects/w12/
+[w12_1]: projects/w12_1/
+[w12_2]: projects/w12_2/
 
 <p align="center"><img src="images/banner.png" alt="banner" /></p>
