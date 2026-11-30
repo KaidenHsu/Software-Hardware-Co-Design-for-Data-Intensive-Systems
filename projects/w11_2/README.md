@@ -1,4 +1,4 @@
-# W11.2 CSR SpMV: Load Balancing Algorithms for Performance Consistency
+# W11.2 Load Balancing Algorithms for Consistent Performance
 
 ## 1. Introduction
 

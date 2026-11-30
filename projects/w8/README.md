@@ -1,4 +1,4 @@
-# W8. CSR SpMV: DDR4 vs HBM2 Off-chip Memory Access Comparison with Gem5 and Ramulator
+# W8. DDR4 vs. HBM2 Memory Traffic with gem5 and Ramulator
 
 ## 1. Introduction
 

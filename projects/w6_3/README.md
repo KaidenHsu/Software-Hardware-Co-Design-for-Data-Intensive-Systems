@@ -1,4 +1,4 @@
-# W6-3. CSR SpMM: Profiling Access Locality Impact with Timing Markers
+# W6-3. Timing Local and Permuted Memory Layouts
 
 ## 1. Introduction
 

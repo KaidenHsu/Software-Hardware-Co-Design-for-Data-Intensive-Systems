@@ -1,4 +1,4 @@
-# W6-4. CSR SpMM: Profiling Access-Locality Impact with Hotspot Analysis and Working-Set Analysis
+# W6-4. Memory Locality Profiling with Hotspots and Working-Set Sweeps
 
 ## 1. Introduction
 

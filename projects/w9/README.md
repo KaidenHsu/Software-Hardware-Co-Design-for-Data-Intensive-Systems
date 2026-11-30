@@ -1,4 +1,4 @@
-# W9. CSR SpMV: AXI4-Stream Accelerator DDR3 Trace Replay and Row-Buffer Analysis with Ramulator
+# W9. DDR3 Trace Replay and Row-Buffer Locality for an AXI4-Stream Accelerator
 
 ## 1. Introduction
 

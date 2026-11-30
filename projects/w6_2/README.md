@@ -1,4 +1,4 @@
-# W6-2. CSR SpMV: Profiling Access Locality Impact with Hotspot Analysis and Working Set Sweep
+# W6-2. Memory Locality Profiling with Hotspots and Working-Set Sweeps
 
 ## 1. Introduction
 

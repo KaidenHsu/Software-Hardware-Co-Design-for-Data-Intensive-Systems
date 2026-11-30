@@ -1,4 +1,4 @@
-# W6-1. CSR SpMV: Memory Footprint and Cache Mapping Analysis
+# W6-1. Memory Footprint and Cache Mapping
 
 ## 1. Introduction
 

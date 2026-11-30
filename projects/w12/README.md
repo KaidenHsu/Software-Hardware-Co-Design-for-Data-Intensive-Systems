@@ -1,4 +1,4 @@
-# W12. Design Space Exploration for an SpMV Accelerator with Optuna
+# W12. Accelerator DSE with Optuna: Comparing Search Strategies
 
 ## 1. Introduction
 
