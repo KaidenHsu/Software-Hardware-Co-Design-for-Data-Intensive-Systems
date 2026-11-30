@@ -16,7 +16,7 @@ Projects | Workload | Description
 [w6_3]: projects/w6_3/
 [w6_4]: projects/w6_4/
 
-## Accelerator Design and Off-chip Memory Accesses
+## Accelerator Design and Memory Subsystem
 
 Projects | Workload | Description
 --- | --- | ---
